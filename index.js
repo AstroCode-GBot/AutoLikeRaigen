@@ -6,7 +6,7 @@ const express = require('express');
 // Configuration
 const BOT_TOKEN = '8924708863:AAET8WiRPC_VhmBmo_Z5WQq5oqCmALAvN4A';
 const ADMIN_IDS = [5684263622, 6434652846];
-const TARGET_API = 'https://raigen.site/x11/fflike/user.php?page=api&action=like&uid=3702453104&server_name=BD&key=FF-A76B15320812CFFC';
+const TARGET_API = 'https://raigen.site/x11/fflike/user.php?page=api&action=like&uid=3702453104&server_name=BD&key=FF-909E559CB39F18E8';
 
 const bot = new TelegramBot(BOT_TOKEN, { polling: true });
 
